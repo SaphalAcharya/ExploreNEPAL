@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { font-family: 'DM Sans', sans-serif; color: #1e2924; font-synthesis: none; text-rendering: optimizeLegibility; }
+html { scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; }
+button, input, select, textarea { font: inherit; }
+button { cursor: pointer; }
+::selection { background: #d7dfca; color: #183c32; }
+
+@layer components {
+  .button-dark { @apply inline-flex items-center justify-center gap-2 rounded-full bg-forest px-6 py-3.5 text-sm font-semibold text-white transition duration-200 hover:bg-moss focus:outline-none focus:ring-2 focus:ring-forest focus:ring-offset-2; }
+  .nav-link { @apply relative py-2 text-[13px] font-medium text-ink/65 transition hover:text-forest; }
+  .nav-link:after { content: ''; @apply absolute -bottom-1 left-0 h-px w-0 bg-forest transition-all duration-300; }
+  .nav-link:hover:after, .nav-link.nav-active:after { @apply w-full; }
+  .nav-active { @apply text-forest; }
+  .eyebrow { @apply text-[10px] font-bold uppercase tracking-[.2em] text-moss; }
+  .eyebrow-light { @apply text-[10px] font-bold uppercase tracking-[.22em] text-white/75; }
+  .link-arrow { @apply inline-flex items-center gap-2 text-sm font-semibold text-forest transition hover:gap-3; }
+  .footer-title { @apply text-[10px] font-semibold uppercase tracking-[.18em] text-white/50; }
+  .footer-link { @apply transition hover:text-white; }
+  .image-tile { @apply relative block overflow-hidden rounded-[16px]; }
+  .image-tile img { @apply absolute inset-0 h-full w-full object-cover transition duration-700; }
+  .image-tile:hover img { @apply scale-[1.05]; }
+  .image-tile-shade { @apply absolute inset-0 bg-gradient-to-t from-black/60 via-black/10 to-transparent transition; }
+  .image-tile:hover .image-tile-shade { @apply from-black/70; }
+}
+.page-enter { animation: page-in .38s ease-out both; }
+.trek-card { transition: transform .25s ease, box-shadow .25s ease; }
+.trek-card:hover { transform: translateY(-4px); box-shadow: 0 16px 38px rgba(24,60,50,.09); }
+.page-hero img { animation: hero-zoom 1.2s ease-out both; }
+@keyframes page-in { from { opacity: .7; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes hero-zoom { from { transform: scale(1.035); } to { transform: scale(1); } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; } }

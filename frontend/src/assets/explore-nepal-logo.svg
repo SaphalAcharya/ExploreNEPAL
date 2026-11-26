@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title description">
+  <title id="title">Explore Nepal logo</title>
+  <description id="description">A Himalayan peak and rising sun in a deep green circle</description>
+  <defs>
+    <linearGradient id="badge" x1="18" y1="12" x2="110" y2="116" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#315F50"/>
+      <stop offset="1" stop-color="#183C32"/>
+    </linearGradient>
+  </defs>
+  <circle cx="64" cy="64" r="60" fill="url(#badge)"/>
+  <circle cx="64" cy="64" r="60" fill="none" stroke="#D7DFCA" stroke-width="3"/>
+  <circle cx="64" cy="45" r="13" fill="#E8C98D"/>
+  <path d="M18 91L44 59l14 17 20-33 32 48H18z" fill="#F7F4EA"/>
+  <path d="M44 59l14 17 20-33 32 48H96L78 72 62 88 49 73 30 91H18l26-32z" fill="#C9D3BE"/>
+  <path d="M44 59l8 10 6 7-8-3-3 5-4-8-13 21H18l26-32zM78 43l32 48H96L78 72 62 88l8-13 8-32z" fill="#183C32" opacity=".88"/>
+  <path d="M31 98c15-7 44-7 66 0" fill="none" stroke="#D7DFCA" stroke-width="4" stroke-linecap="round"/>
+</svg>

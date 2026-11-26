@@ -1,0 +1,7 @@
+export { Home } from './Home'
+export { Destinations, Packages } from './Listings'
+export { TrekDetails } from './TrekDetails'
+export { About } from './About'
+export { Contact, Booking } from './Forms'
+export { Login, MyBookings, Register } from './Auth'
+export { StaffDashboard } from './StaffDashboard'
